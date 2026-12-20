@@ -42,7 +42,7 @@ if Config.VersionChecker then
 
     AddEventHandler('onResourceStart', function(resourceName)
 
-        -- If the started resource does not start with `tp_` which returns titans productions scripts, we return the code.
+        -- If the started resource does not start with `tp_` which returns arkhyron scripts, we return the code.
         if not startsWith(resourceName, "tp_") then
            return
         end
